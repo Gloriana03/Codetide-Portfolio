@@ -1,0 +1,9 @@
+Model,Experiment,Training Time Seconds,Test Inference Time Seconds
+Logistic Regression,Experiment 1 - Vital Signs,1.0852887729997749,0.0168185330003325
+Logistic Regression,Experiment 2 - Vital Signs + Labs,1.0331000040005165,0.0166969539995989
+Random Forest,Experiment 1 - Vital Signs,24.05633767400002,0.4248586280000381
+Random Forest,Experiment 2 - Vital Signs + Labs,22.633171477000133,0.3147181680001267
+MLP,Experiment 1 - Vital Signs,35.46101617000022,0.1527738189997762
+MLP,Experiment 2 - Vital Signs + Labs,35.45883966299971,0.1126322029999755
+XGBoost,Experiment 1 - Vital Signs,5.327697641,0.1422394450000013
+XGBoost,Experiment 2 - Vital Signs + Labs,6.079620886000015,0.1163107480000178

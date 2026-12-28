@@ -1,0 +1,5 @@
+Metric,Model,Experiment,Value
+Precision,MLP,Experiment 2 - Vital Signs + Labs,0.064886515353805
+Recall,Threshold Baseline,Experiment 1 - Vital Signs,0.3366714353838817
+F1-score,Random Forest,Experiment 2 - Vital Signs + Labs,0.0840921264059989
+PR-AUC,MLP,Experiment 2 - Vital Signs + Labs,0.0390991708648959

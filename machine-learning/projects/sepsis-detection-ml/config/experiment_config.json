@@ -1,0 +1,70 @@
+{
+    "project_name": "Can Simple Machine Learning Support Sepsis Detection?",
+
+    "random_seed":42,
+
+    "data_split": {
+        "train":0.70,
+        "validation": 0.15,
+        "test": 0.15,
+        "split_level": "patient"
+    },
+
+    "target": "SepsisLabel",
+
+    "expermint_1": {
+        "name": "Virtual Signs Only",
+        "features": [
+            "HR",
+            "Temp",
+            "O2Sat",
+            "SBP",
+            "Resp"
+        ]
+    },
+
+    "expermint_2": {
+        "name": "Vital Signs and Laboratory Measurements",
+        "features": [
+            "HR",
+            "Temp",
+            "O2Sat",
+            "SBP",
+            "Resp",
+            "WBC",
+            "Lactate"
+        ]
+    },
+
+    "preprocessing": {
+        "missing_value_strategy": "median",
+        "fit_imputation_on": "training_data_only",
+        "fit_scaling_on": "training_data_only",
+        "preserve_patient_chronology": true
+    },
+
+    "models": [
+        "Logistic Regression",
+        "Random Forest",
+        "Multi-Layer Perception"
+    ],
+
+    "baseline": {
+        "name": "INEWS-informed threshold baseline",
+        "note": "The rule will use selected available measurements and will not reproduce the full INEWS framework."
+    },
+
+    "evaluation_metrics": [
+        "precision",
+        "recall",
+        "f1_score",
+        "pr_auc",
+        "false_positives",
+        "false_negatives"
+    ],
+
+    "threshold_selection": {
+        "selection_set": "validation",
+        "test_threshold_fixed_before_evaluation": true
+    }
+}

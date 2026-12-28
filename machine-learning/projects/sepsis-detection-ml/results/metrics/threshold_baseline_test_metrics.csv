@@ -1,0 +1,9 @@
+Metric,Value
+Precision,0.03241505968778696
+Recall,0.3366714353838817
+F1-score,0.059136407421367845
+PR-AUC,0.030211211570645227
+True Negatives,187960.0
+False Positives,42148.0
+False Negatives,2782.0
+True Positives,1412.0

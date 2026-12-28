@@ -1,0 +1,7 @@
+Level,Category,Count,Percentage
+Patient,Total patients,40336,100.0
+Patient,Patients with at least one positive SepsisLabel,2932,7.268940896469656
+Patient,Patients with no positive SepsisLabel,37404,92.73105910353034
+Hourly observation,Total hourly observations,1552210,100.0
+Hourly observation,Sepsis-positive observations,27916,1.798467990800214
+Hourly observation,Sepsis-negative observations,1524294,98.20153200919978

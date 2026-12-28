@@ -1,0 +1,33 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Web development
+node_modules/
+dist/
+
+# Operating system files
+.DS_Store
+
+# Raw and processed datasets
+**/data/raw/**
+**/data/processed/**
+!**/data/raw/.gitkeep
+!**/data/processed/.gitkeep
+
+# Individual model predictions
+**/results/predictions/**
+!**/results/predictions/.gitkeep
+**/results/tables/representative_error_comparison.csv

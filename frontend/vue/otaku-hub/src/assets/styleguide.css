@@ -1,0 +1,48 @@
+/* Global layout reset for full-viewport intro */
+html, body, #app {
+    margin: 0;
+    padding: 0;
+    background: black;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+  :root {
+    /* 🌑 Primary */
+    --color-black: #000000;
+  
+    /* 🌕 Secondary */
+    --color-white: #ffffff;
+  
+    /* 🔴 Accent */
+    --color-japanese-red: #bc002d;
+  
+    /* 🪶 Soft */
+    --color-beige: #faf1e6;
+
+       /* 🔴 Accent Buttons */
+
+       --color-dark-japanese-red: #6c001a;
+       
+  
+    /* ✍️ Typography */
+    --font-heading: 'Inter', sans-serif;
+    --font-kanji: 'Shippori Mincho', serif;
+  
+    /* Font sizes */
+    --text-h1: 64px;
+    --text-h2: 32px;
+    --text-h3: 24px;
+    --text-body: 16px;
+    --text-small: 14px;
+    --text-meta: 12px;
+  
+    /* Line height scale (approximate) */
+    --lh-h1: 1.2;
+    --lh-h2: 1.3;
+    --lh-h3: 1.3;
+    --lh-body: 1.5;
+    --lh-small: 1.4;
+    --lh-meta: 1.3;
+  }
+  

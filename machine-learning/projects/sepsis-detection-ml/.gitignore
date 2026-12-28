@@ -1,0 +1,47 @@
+# DATA
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+results/predictions/*
+!results/predictions/.gitkeep
+
+# PYTHON
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# JUPYTER
+.ipynb_checkpoints/
+
+# VIRTUAL ENVIRONMENTS
+venv/
+.venv/
+env/
+.env/
+.env
+.env.*
+!.env.example
+
+# VS CODE / IDE
+.vscode/
+.idea/
+
+# MAC / WINDOWS SYSTEM FILES
+.DS_Store
+Thumbs.db
+
+# TEMPORARY FILES
+*.tmp
+*.temp
+*.log
+
+# SAVED MODEL FILES
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.ubj
